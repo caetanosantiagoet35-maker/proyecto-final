@@ -41,9 +41,7 @@ El proyecto está preparado inicialmente para el desarrollo y las pruebas de la 
 
 La propuesta detallada del proyecto se encuentra en la Wiki de GitHub.
 
-[Ver la propuesta completa del proyecto](https://github.com/caetanosantiagoet35-maker/proyecto-final/wiki)
-
-> Este enlace será actualizado para apuntar directamente a la página específica de la propuesta una vez creada la Wiki.
+[Ver la propuesta completa del proyecto](https://github.com/caetanosantiagoet35-maker/proyecto-final/wiki/Propuesta-del-Proyecto)
 
 ## Compilación y Ejecución
 
